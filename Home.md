@@ -27,6 +27,7 @@ interface MyEntityRepository extends MongoRepository<MyEntity, String> {
     public void delete(MyEntity t);
 }
     ```
+  2. Oauth
 
 ### Demo
 
