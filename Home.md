@@ -8,6 +8,7 @@
   - Adopting HAL(Hypermedia Application Language) will make your API explorable
 2. Micro Service
 3. Spring Boot
+  - auto deployment
 4. Demo
   1. disable
     ```java
