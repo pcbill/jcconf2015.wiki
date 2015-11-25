@@ -30,6 +30,11 @@ interface MyEntityRepository extends MongoRepository<MyEntity, String> {
     ```
   2. Oauth
 
+### Command
+1. curl localhost:8080/books
+2. curl -X POST -d '{"name":"book1","author":"bill"}' -H "Content-Type: application/json" localhost:8080/books
+3. curl -X DELETE localhost:8080/books/1
+
 ### Demo
 
 http://start.spring.io/
