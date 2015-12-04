@@ -34,6 +34,8 @@ interface MyEntityRepository extends MongoRepository<MyEntity, String> {
 1. curl -X GET localhost:8080/books
 2. curl -X POST -d '{"name":"Book1","author":"Bill"}' -H "Content-Type: application/json" localhost:8080/books
 3. curl -X DELETE localhost:8080/books/1
+4. curl -X POST -d "password=test&username=test&scope=all&grant_type=password" -u clientapp:123456 localhost:8080/oauth/token
+5. curl -X GET -H 'Authorization: Bearer 6728c3a1-9ba1-4722-b7cf-c42992909414' localhost:8080
 
 ### Demo
 
